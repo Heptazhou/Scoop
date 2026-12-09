@@ -1,6 +1,6 @@
 {
-    "$id": "http://scoop.sh/draft/schema#",
-    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "https://scoop.sh/draft/schema",
+    "$schema": "https://json-schema.org/draft/2020-12/meta/validation",
     "additionalProperties": false,
     "definitions": {
         "hashPattern": {
@@ -358,10 +358,6 @@
         "installer": {
             "additionalProperties": false,
             "properties": {
-                "_comment": {
-                    "description": "Undocumented: only used in scoop-extras/oraclejdk* and scoop-extras/appengine-go",
-                    "type": "string"
-                },
                 "args": {
                     "$ref": "#/definitions/stringOrArrayOfStrings"
                 },
@@ -526,10 +522,6 @@
             "type": "string",
             "format": "uri"
         },
-        "_comment": {
-            "description": "Deprecated. Use ## instead.",
-            "$ref": "#/definitions/stringOrArrayOfStrings"
-        },
         "##": {
             "description": "A comment.",
             "$ref": "#/definitions/stringOrArrayOfStrings"
@@ -569,7 +561,7 @@
             "$ref": "#/definitions/stringOrArrayOfStrings"
         },
         "description": {
-            "type": "string"
+            "$ref": "#/definitions/stringOrArrayOfStrings"
         },
         "env_add_path": {
             "$ref": "#/definitions/stringOrArrayOfStrings"
