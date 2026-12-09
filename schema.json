@@ -569,7 +569,7 @@
             "$ref": "#/definitions/stringOrArrayOfStrings"
         },
         "description": {
-            "type": "string"
+            "$ref": "#/definitions/stringOrArrayOfStrings"
         },
         "env_add_path": {
             "$ref": "#/definitions/stringOrArrayOfStrings"
